@@ -1,0 +1,26 @@
+{
+  "sessionId": "sess_n1vfv9jr",
+  "fullHistory": [
+    {
+      "role": "user",
+      "content": "Give a brief, friendly welcome overview of what you can help with in this project. Use markdown with emoji section headers. Cover: Poses & Movement, Physics Simulation, Joint & Hand Control, and Code & Controls. Never use the word \"Animations\" — always say \"Physics Simulation\" instead. Keep it concise around 8–10 lines."
+    },
+    {
+      "role": "assistant",
+      "content": "## 👋 Welcome to Your Roba Studio Project!\n\n- **🧍‍♀️ Poses & Movement** – Define robot poses, set joint angles, and switch between saved configurations.  \n- **⚙️ Physics Simulation** – Tune gravity, friction, and solver settings so the robot behaves realistically.  \n- **🦾 Joint & Hand Control** – Add motors, position/velocity actuators, and tactile sensors for precise limb and hand manipulation.  \n- **💻 Code & Controls** – Write JavaScript helpers, map keyboard/gamepad inputs, and create custom control loops.  \n\nLet me know what you'd like to build or modify, and we’ll get it running in Roba Studio!"
+    }
+  ],
+  "agentHistory": [
+    {
+      "role": "user",
+      "content": "Give a brief, friendly welcome overview of what you can help with in this project. Use markdown with emoji section headers. Cover: Poses & Movement, Physics Simulation, Joint & Hand Control, and Code & Controls. Never use the word \"Animations\" — always say \"Physics Simulation\" instead. Keep it concise around 8–10 lines."
+    },
+    {
+      "role": "assistant",
+      "content": "## 👋 Welcome to Your Roba Studio Project!\n\n- **🧍‍♀️ Poses & Movement** – Define robot poses, set joint angles, and switch between saved configurations.  \n- **⚙️ Physics Simulation** – Tune gravity, friction, and solver settings so the robot behaves realistically.  \n- **🦾 Joint & Hand Control** – Add motors, position/velocity actuators, and tactile sensors for precise limb and hand manipulation.  \n- **💻 Code & Controls** – Write JavaScript helpers, map keyboard/gamepad inputs, and create custom control loops.  \n\nLet me know what you'd like to build or modify, and we’ll get it running in Roba Studio!"
+    }
+  ],
+  "compressionCount": 0,
+  "workspaceRoot": "/home/robacrh/roba/roba-laravel/repos/coffee598/boston-dynamic",
+  "savedAt": 1779732633416
+}
